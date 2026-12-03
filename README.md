@@ -1,36 +1,32 @@
 # Damot Auto Corporation — Website
 
-One-page responsive website for Damot Auto Corporation, a complete auto repair & body shop at 1861 O'Connor Drive, Unit 4, North York, ON.
+Official website of **Damot Auto Corporation**, a complete auto repair and body shop in North York, Ontario.
 
-Designed & developed by [Melaku Digital Inc.](https://melakudigitalinc.com/)
+🌐 **Live site:** https://damotauto.ca
 
-## Structure
+## About the business
 
-```
-index.html                 The whole site (HTML, CSS and JS in one file)
-assets/img/                Hero and before/after photos
-assets/logo/               Current logo (piston badge), light version and icon/favicon
-assets/logo/alternatives/  Gear and wheel logo options + presentation sheet
-```
+- **Address:** 1861 O'Connor Drive, Unit 4, North York, ON M4A 1X1 (behind Rogers Auto, across from Eglinton Square)
+- **Office:** 416 751 0966
+- **Owner:** 437 267 4611 (call or WhatsApp)
+- **Bookings — AI receptionist:** 437 466 0377
+- **Email:** admin@damotauto.ca
 
-## Run locally
+## What the site offers
 
-Open `index.html` in a browser, or serve the folder:
+- Mechanical repair, collision and body work, painting and refinishing
+- Oil changes, tire changes and winter tires
+- Maintenance guide and parts & tires quotes
+- Used car sales
+- Free estimate requests by email or WhatsApp
+- Directions and map to the shop
 
-```
-python3 -m http.server 8000
-```
+## AI receptionist
 
-Then visit http://localhost:8000. Use your browser's device toolbar (Chrome DevTools → Toggle device toolbar) to check phone and tablet sizes.
+The website chat and the booking line (437 466 0377) are powered by **[Hyremo](https://hyremo.ai)**, an AI receptionist product of **[Melaku Digital Inc.](https://melakudigitalinc.com)**. It answers customer questions and helps book appointments.
 
-## Before launch
+## Credits
 
-- [ ] Replace sample used-car listings (`$xx,xxx`) with real inventory, prices and photos
-- [ ] Replace social links (search `TODO: replace with Damot's real profile URLs`, two places)
-- [ ] Connect the estimate form to a backend or form service (it currently formats the request for the customer to copy)
-- [ ] Confirm hours, warranty, OMVIC registration, safety certificate and history-report claims with the owner
-- [ ] Replace card-derived images with real shop photos
+Designed and developed by **[Melaku Digital Inc.](https://melakudigitalinc.com)** — North York, Ontario.
 
-## Deploy
-
-Static site, no build step. Works on GitHub Pages, Netlify, Vercel or Cloudflare Pages.
+© 2026 Damot Auto Corporation. All rights reserved.

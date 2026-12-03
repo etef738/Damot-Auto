@@ -1,0 +1,5 @@
+# Keep project and hidden files off the public website
+<FilesMatch "(^\.|\.md$)">
+  Require all denied
+</FilesMatch>
+Options -Indexes
